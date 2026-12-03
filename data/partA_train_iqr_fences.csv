@@ -1,0 +1,5 @@
+column,q1_train,q3_train,iqr_train,lower_fence_train,upper_fence_train,train_outlier_count
+order_value_inr,404.0,1066.0,662.0,-589.0,2059.0,124
+distance_km,2.13,5.59,3.46,-3.0599999999999996,10.78,249
+prep_time_min,13.9,22.3,8.4,1.299999999999999,34.900000000000006,38
+rider_load,1.0,3.0,2.0,-2.0,6.0,42

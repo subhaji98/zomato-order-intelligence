@@ -1,0 +1,7 @@
+step,rows,missing_cells,duplicate_rows
+raw_input,12400,1491,400
+remove_exact_duplicates,12000,1440,0
+standardize_strings_and_weather_missing,12000,1440,0
+parse_both_timestamp_formats,12000,1440,0
+convert_order_value_to_numeric,12000,1440,0
+remove_impossible_orders,11960,1437,0
