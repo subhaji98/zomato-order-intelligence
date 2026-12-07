@@ -1,0 +1,67 @@
+{
+  "model": "Logistic Regression",
+  "explained_rows": 500,
+  "feature_count": 23,
+  "top_features": [
+    {
+      "feature": "numeric__rider_load",
+      "mean_abs_shap": 0.4431752199936976
+    },
+    {
+      "feature": "numeric__distance_km",
+      "mean_abs_shap": 0.40911493106977276
+    },
+    {
+      "feature": "numeric__items",
+      "mean_abs_shap": 0.3965566316972658
+    },
+    {
+      "feature": "numeric__promo_used",
+      "mean_abs_shap": 0.31566733414313825
+    },
+    {
+      "feature": "categorical__payment_mode_cod",
+      "mean_abs_shap": 0.29318898029610746
+    },
+    {
+      "feature": "categorical__weather_clear",
+      "mean_abs_shap": 0.15760249177200697
+    },
+    {
+      "feature": "categorical__weather_rain",
+      "mean_abs_shap": 0.15289529259841927
+    },
+    {
+      "feature": "categorical__payment_mode_upi",
+      "mean_abs_shap": 0.15218145937811947
+    },
+    {
+      "feature": "numeric__order_value_inr",
+      "mean_abs_shap": 0.13370125472841302
+    },
+    {
+      "feature": "numeric__order_dayofweek",
+      "mean_abs_shap": 0.11206849399577296
+    },
+    {
+      "feature": "numeric__is_weekend",
+      "mean_abs_shap": 0.10295275230999475
+    },
+    {
+      "feature": "categorical__weather_heavy_rain",
+      "mean_abs_shap": 0.10191283535535867
+    },
+    {
+      "feature": "categorical__payment_mode_wallet",
+      "mean_abs_shap": 0.09883637390514784
+    },
+    {
+      "feature": "categorical__payment_mode_card",
+      "mean_abs_shap": 0.08720316173707574
+    },
+    {
+      "feature": "numeric__order_month",
+      "mean_abs_shap": 0.07995231898284173
+    }
+  ]
+}

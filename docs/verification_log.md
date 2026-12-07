@@ -1,5 +1,5 @@
 
-## Part B1 — ETA Regression Verification
+## Part B1 ï¿½ ETA Regression Verification
 
 - Training dataset: 9,568 rows
 - Test dataset: 2,392 rows
@@ -15,4 +15,37 @@
 - Finite predictions: PASS
 - SHA-256 verification: PASS
 - Checksum: 8103fb2948be7afcb6ef0fcc9970827c1e7da3ded02810ed17ee250f27cdf7b5
+
+## Part B2 - Cancellation Risk Classification Verification
+
+- Training dataset: 9,568 rows
+- Test dataset: 2,392 rows
+- Cancellation rate: 6.54%
+- Models compared: Logistic Regression, Random Forest, XGBoost
+- Selected model: Logistic Regression
+- Selection metric: Validation PR-AUC = 0.2877
+- Test precision: 0.2897
+- Test recall: 0.4650
+- Test F1-score: 0.3570
+- Test PR-AUC: 0.3008
+- Test ROC-AUC: 0.8034
+- Selected threshold: 0.72
+- Confusion matrix: [[2056, 179], [84, 73]]
+- Model load test: PASS
+- Prediction count: 2,392
+- Finite probabilities: PASS
+- SHA-256: C6D540F63B0F3176178EC089BEF5936A776DAA1F20B7A19246CD96299CF76DDB
+
+### Calibration
+- Method: Sigmoid calibration
+- Cross-validation folds: 5
+- Test Brier score: 0.0531
+- Test log loss: 0.1986
+- Calibrated threshold: 0.12
+
+### Explainability
+- Method: SHAP LinearExplainer
+- Explained samples: 500
+- Top feature: rider_load
+- SHAP importance report: PASS
 
