@@ -1,0 +1,3 @@
+model,test_rmse,test_interactions,neighbor_coverage
+Global Mean Baseline,1.1751047618172348,3939,0.0
+User-Mean-Centered Item-Based CF,1.1712938570563038,3939,0.4970804772784971
