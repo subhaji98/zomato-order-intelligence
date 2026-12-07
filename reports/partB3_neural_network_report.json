@@ -1,0 +1,34 @@
+{
+  "model": "PyTorch MLP",
+  "architecture": [
+    64,
+    32,
+    1
+  ],
+  "device": "cpu",
+  "epochs_completed": 28,
+  "best_epoch": 20,
+  "best_validation_pr_auc": 0.2899610623847272,
+  "positive_weight": 14.277444839477539,
+  "test_metrics": {
+    "threshold": 0.7700000000000002,
+    "precision": 0.297029702970297,
+    "recall": 0.3821656050955414,
+    "f1": 0.3342618384401114,
+    "pr_auc": 0.29724179556985575,
+    "roc_auc": 0.7707319853517434
+  },
+  "training_rows": 7654,
+  "validation_rows": 1914,
+  "test_rows": 2392,
+  "elapsed_seconds": 16.06,
+  "selected_threshold": 0.7700000000000002,
+  "validation_threshold_metrics": {
+    "threshold": 0.7700000000000002,
+    "precision": 0.33783783783783783,
+    "recall": 0.4,
+    "f1": 0.3663003663003663,
+    "pr_auc": 0.2899610623847272,
+    "roc_auc": 0.7811246506428172
+  }
+}

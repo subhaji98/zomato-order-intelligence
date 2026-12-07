@@ -49,3 +49,23 @@
 - Top feature: rider_load
 - SHAP importance report: PASS
 
+
+## Part B3 - PyTorch Neural Network Verification
+
+- Architecture: 64 -> 32 -> 1
+- Framework: PyTorch 2.15.0+cpu
+- Training rows: 7,654
+- Validation rows: 1,914
+- Test rows: 2,392
+- Best epoch: 20
+- Best validation PR-AUC: 0.28996
+- Selected threshold: 0.77
+- Test precision: 0.29703
+- Test recall: 0.38217
+- Test F1: 0.33426
+- Test PR-AUC: 0.29724
+- Test ROC-AUC: 0.77073
+- Early stopping: PASS
+- Model saved: cancel_mlp.pt
+- Training history saved: PASS
+- Model reload verification: Pending
