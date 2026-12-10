@@ -1,0 +1,4 @@
+rank,doc_id,distance,text
+1,ZPOL-PY-01,0.6626198291778564,"When money is debited but the order is not placed, the amount is automatically reversed within 3 working days."
+2,ZPOL-RF-02,0.8863548040390015,An order cancelled before the restaurant accepts it is refunded in full to the original payment method within 5 to 7 working days.
+3,ZPOL-SF-02,0.9383051991462708,"For orders placed after 11 pm, riders may call to confirm the address before pickup for safety reasons."
