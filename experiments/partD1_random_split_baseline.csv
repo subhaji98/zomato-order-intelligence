@@ -1,0 +1,2 @@
+model,training_tickets,test_tickets,accuracy,macro_precision,macro_recall,macro_f1,random_seed
+TF-IDF + Logistic Regression,500,100,1.0,1.0,1.0,1.0,42

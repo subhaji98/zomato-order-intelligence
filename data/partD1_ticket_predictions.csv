@@ -1,0 +1,116 @@
+ticket_id,text,category,predicted_category,correct_prediction
+1,how do I get a refund for cancelled order urgent,refund,refund,True
+2,received a different dish,wrong_item,wrong_item,True
+11,you sent the wrong order very disappointed,wrong_item,wrong_item,True
+22,need reimbursement for the order very disappointed,refund,refund,True
+26,the food was cold and stale please help,food_quality,food_quality,True
+41,an item is missing from my bag please help,wrong_item,wrong_item,True
+44,the food was cold and stale please help,food_quality,food_quality,True
+45,pizza was soggy and undercooked very disappointed,food_quality,food_quality,True
+46,payment failed twice on UPI please help,payment_failure,payment_failure,True
+55,OTP not coming to my number this is the third time,account,account,True
+57,OTP not coming to my number order placed yesterday,account,account,True
+59,payment failed twice on UPI please help,payment_failure,payment_failure,True
+64,I want my money back very disappointed,refund,refund,True
+65,biryani tasted bad and smelled off order placed yesterday,food_quality,food_quality,True
+66,delivery time keeps increasing order placed yesterday,delivery_delay,delivery_delay,True
+75,how do I get a refund for cancelled order this is the third time,refund,refund,True
+76,delivery time keeps increasing order placed yesterday,delivery_delay,delivery_delay,True
+78,how do I get a refund for cancelled order please help,refund,refund,True
+84,biryani tasted bad and smelled off this is the third time,food_quality,food_quality,True
+85,wallet balance deducted without order urgent,payment_failure,payment_failure,True
+94,an item is missing from my bag please help,wrong_item,wrong_item,True
+95,OTP not coming to my number very disappointed,account,account,True
+99,need reimbursement for the order very disappointed,refund,refund,True
+109,card declined but amount debited order placed yesterday,payment_failure,payment_failure,True
+112,payment failed twice on UPI,payment_failure,payment_failure,True
+116,payment failed twice on UPI please help,payment_failure,payment_failure,True
+120,an item is missing from my bag urgent,wrong_item,wrong_item,True
+128,found a hair in my food urgent,food_quality,food_quality,True
+132,food arrived after an hour please help,delivery_delay,delivery_delay,True
+135,my order is very late order placed yesterday,delivery_delay,delivery_delay,True
+138,cannot log in to my account this is the third time,account,account,True
+157,need reimbursement for the order very disappointed,refund,refund,True
+165,update my saved address this is the third time,account,account,True
+178,need reimbursement for the order very disappointed,refund,refund,True
+187,cannot log in to my account very disappointed,account,account,True
+197,money was deducted but order failed urgent,payment_failure,payment_failure,True
+203,cannot log in to my account very disappointed,account,account,True
+204,received a different dish,wrong_item,wrong_item,True
+208,you sent the wrong order urgent,wrong_item,wrong_item,True
+214,found a hair in my food urgent,food_quality,food_quality,True
+216,card declined but amount debited order placed yesterday,payment_failure,payment_failure,True
+219,card declined but amount debited order placed yesterday,payment_failure,payment_failure,True
+221,cannot log in to my account very disappointed,account,account,True
+223,OTP not coming to my number very disappointed,account,account,True
+243,you sent the wrong order very disappointed,wrong_item,wrong_item,True
+244,you sent the wrong order please help,wrong_item,wrong_item,True
+248,the food was cold and stale please help,food_quality,food_quality,True
+250,card declined but amount debited order placed yesterday,payment_failure,payment_failure,True
+251,an item is missing from my bag please help,wrong_item,wrong_item,True
+262,an item is missing from my bag urgent,wrong_item,wrong_item,True
+271,money was deducted but order failed urgent,payment_failure,payment_failure,True
+272,rider has not reached yet this is the third time,delivery_delay,delivery_delay,True
+278,rider has not reached yet this is the third time,delivery_delay,delivery_delay,True
+284,how do I get a refund for cancelled order please help,refund,refund,True
+291,cannot log in to my account very disappointed,account,account,True
+303,payment failed twice on UPI please help,payment_failure,payment_failure,True
+306,biryani tasted bad and smelled off this is the third time,food_quality,food_quality,True
+308,you sent the wrong order please help,wrong_item,wrong_item,True
+318,cannot log in to my account this is the third time,account,account,True
+320,food arrived after an hour urgent,delivery_delay,delivery_delay,True
+321,you sent the wrong order please help,wrong_item,wrong_item,True
+322,food arrived after an hour please help,delivery_delay,delivery_delay,True
+328,biryani tasted bad and smelled off order placed yesterday,food_quality,food_quality,True
+334,I want my money back very disappointed,refund,refund,True
+335,need reimbursement for the order very disappointed,refund,refund,True
+361,pizza was soggy and undercooked very disappointed,food_quality,food_quality,True
+366,OTP not coming to my number very disappointed,account,account,True
+369,delivery time keeps increasing order placed yesterday,delivery_delay,delivery_delay,True
+374,how do I get a refund for cancelled order please help,refund,refund,True
+376,payment failed twice on UPI please help,payment_failure,payment_failure,True
+382,you sent the wrong order urgent,wrong_item,wrong_item,True
+387,OTP not coming to my number order placed yesterday,account,account,True
+388,biryani tasted bad and smelled off order placed yesterday,food_quality,food_quality,True
+389,OTP not coming to my number order placed yesterday,account,account,True
+390,an item is missing from my bag please help,wrong_item,wrong_item,True
+392,wallet balance deducted without order,payment_failure,payment_failure,True
+398,received a different dish,wrong_item,wrong_item,True
+399,cannot log in to my account very disappointed,account,account,True
+403,an item is missing from my bag urgent,wrong_item,wrong_item,True
+408,received a different dish,wrong_item,wrong_item,True
+416,I want my money back very disappointed,refund,refund,True
+417,pizza was soggy and undercooked very disappointed,food_quality,food_quality,True
+427,an item is missing from my bag urgent,wrong_item,wrong_item,True
+436,money was deducted but order failed urgent,payment_failure,payment_failure,True
+437,wallet balance deducted without order,payment_failure,payment_failure,True
+439,please refund the amount for this order,refund,refund,True
+440,how do I get a refund for cancelled order please help,refund,refund,True
+444,how do I get a refund for cancelled order please help,refund,refund,True
+454,wallet balance deducted without order,payment_failure,payment_failure,True
+461,received a different dish,wrong_item,wrong_item,True
+467,biryani tasted bad and smelled off order placed yesterday,food_quality,food_quality,True
+471,OTP not coming to my number order placed yesterday,account,account,True
+472,still waiting for my order since long very disappointed,delivery_delay,delivery_delay,True
+474,how do I get a refund for cancelled order urgent,refund,refund,True
+483,received a different dish,wrong_item,wrong_item,True
+485,you sent the wrong order please help,wrong_item,wrong_item,True
+493,OTP not coming to my number order placed yesterday,account,account,True
+494,food arrived after an hour urgent,delivery_delay,delivery_delay,True
+498,cannot log in to my account very disappointed,account,account,True
+499,wallet balance deducted without order,payment_failure,payment_failure,True
+504,an item is missing from my bag please help,wrong_item,wrong_item,True
+505,cannot log in to my account this is the third time,account,account,True
+510,rider has not reached yet this is the third time,delivery_delay,delivery_delay,True
+515,rider has not reached yet this is the third time,delivery_delay,delivery_delay,True
+525,cannot log in to my account this is the third time,account,account,True
+527,payment failed twice on UPI please help,payment_failure,payment_failure,True
+528,an item is missing from my bag please help,wrong_item,wrong_item,True
+529,you sent the wrong order very disappointed,wrong_item,wrong_item,True
+538,cannot log in to my account this is the third time,account,account,True
+551,cannot log in to my account very disappointed,account,account,True
+553,biryani tasted bad and smelled off this is the third time,food_quality,food_quality,True
+565,the food was cold and stale please help,food_quality,food_quality,True
+567,an item is missing from my bag please help,wrong_item,wrong_item,True
+578,pizza was soggy and undercooked very disappointed,food_quality,food_quality,True
+593,my order is very late order placed yesterday,delivery_delay,delivery_delay,True

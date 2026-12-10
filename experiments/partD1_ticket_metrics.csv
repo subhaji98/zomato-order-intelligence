@@ -1,0 +1,2 @@
+model,split_method,training_unique_messages,testing_unique_messages,test_ticket_instances,text_overlap,accuracy,macro_precision,macro_recall,macro_f1,unique_message_accuracy,unique_message_macro_precision,unique_message_macro_recall,unique_message_macro_f1,random_seed
+TF-IDF + Logistic Regression,unique_text_stratified,137,35,115,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,42
