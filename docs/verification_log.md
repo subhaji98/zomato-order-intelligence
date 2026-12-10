@@ -1,5 +1,5 @@
-
-## Part B1 � ETA Regression Verification
+﻿
+## Part B1 ï¿½ ETA Regression Verification
 
 - Training dataset: 9,568 rows
 - Test dataset: 2,392 rows
@@ -69,3 +69,36 @@
 - Model saved: cancel_mlp.pt
 - Training history saved: PASS
 - Model reload verification: Pending
+
+## Part D3 - Retrieval Evaluation Verification
+
+- Help-center documents: 18
+- Golden questions: 16
+- Dense model: sentence-transformers/all-MiniLM-L6-v2
+- Cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2
+- BM25 implementation: rank-bm25
+- Hybrid method: Reciprocal Rank Fusion (RRF)
+- Evaluation methods: 4
+- Total evaluation records: 64
+- Duplicate question/method records: 0
+- Missing top-1 predictions: 0
+
+### Retrieval Metrics
+
+| Method | Hit@1 | Hit@3 | Hit@5 | MRR |
+|---|---:|---:|---:|---:|
+| Dense | 0.8125 | 0.8750 | 0.9375 | 0.8529 |
+| Cross-encoder | 0.7500 | 0.8125 | 0.8125 | 0.7960 |
+| Hybrid RRF | 0.5625 | 0.6875 | 0.8750 | 0.6814 |
+| BM25 | 0.3750 | 0.6875 | 0.6875 | 0.5496 |
+
+- Best method by MRR: Dense
+- Overall expected-document top-5 retrieval: 53/64
+- Per-question evaluation CSV: PASS
+- Detailed rankings CSV: PASS
+- Aggregate summary CSV: PASS
+- Evaluation report: PASS
+- Four retrieval methods evaluated on all 16 questions: PASS
+
+
+
