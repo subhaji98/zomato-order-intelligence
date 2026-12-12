@@ -137,3 +137,24 @@
 - Similarity-based abstention: PASS
 - Unsupported-question rejection: PASS
 - Artifact verification: PASS
+
+## Part D5 - Input and Output Guardrails Verification
+
+- Input guardrail tests: 8/8 PASS
+- Output guardrail tests: 8/8 PASS
+- Total tests: 16
+- Failed tests: 0
+- Input validation, injection detection and PII redaction: PASS
+- Output validation, grounding and internal-information leakage checks: PASS
+- Evaluation summary CSV: `experiments/partD5_guardrail_summary.csv`
+- Evaluation report: `reports/partD5_guardrail_report.md`
+
+### D5 Limitations
+- Tests use a small manually defined test set.
+- Pattern-based PII detection is not comprehensive.
+- Passing the tests is not a production security guarantee.
+
+### D5 Overall Verification
+- Input guardrails: PASS
+- Output guardrails: PASS
+- Artifact generation: PASS
