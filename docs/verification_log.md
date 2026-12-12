@@ -158,3 +158,30 @@
 - Input guardrails: PASS
 - Output guardrails: PASS
 - Artifact generation: PASS
+
+## Part D6 - Final Support Assistant Evaluation
+
+- Ticket classification unique-message accuracy: 1.0000
+- Ticket classification unique-message macro F1: 1.0000
+- Persistent ChromaDB index verification: PASS
+- Dense retrieval Hit@1: 0.8125
+- Dense retrieval Hit@5: 0.9375
+- Dense retrieval MRR: 0.8529
+- Grounded answers accepted: 9/16
+- Grounded answer precision: 1.0000
+- Grounded answer coverage: 0.5625
+- Unsupported-question tests: 5/5 PASS
+- Input/output guardrail tests: 16/16 PASS
+- Final scorecard: `experiments/partD6_final_scorecard.csv`
+- Final evaluation report: `reports/partD6_final_evaluation_report.md`
+
+### D6 Limitations
+- Evaluation datasets are synthetic and relatively small.
+- Similarity threshold calibration and answer evaluation use the same golden set.
+- Perfect ticket classification metrics should not be interpreted as production performance.
+- Further independent testing is required before deployment.
+
+### D6 Overall Verification
+- Final evaluation script: PASS
+- Scorecard generation: PASS
+- Final report generation: PASS

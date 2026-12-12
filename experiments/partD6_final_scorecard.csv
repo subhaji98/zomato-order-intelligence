@@ -1,0 +1,11 @@
+component,metric,value,unit,status
+D1 Ticket triage,Unique-message accuracy,1.0,ratio,PASS
+D1 Ticket triage,Unique-message macro F1,1.0,ratio,PASS
+D2 Retrieval index,Persistent index verification,1.0,boolean,PASS
+D3 Retrieval,Dense Hit@1,0.8125,ratio,MEASURED
+D3 Retrieval,Dense Hit@5,0.9375,ratio,MEASURED
+D3 Retrieval,Dense MRR,0.8528645833333334,ratio,MEASURED
+D4 Grounded answers,Accepted answer precision,1.0,ratio,MEASURED
+D4 Grounded answers,Answer coverage,0.5625,ratio,MEASURED
+D4 Negative guardrails,Unsupported question tests passed,5.0,count,PASS
+D5 Input/output guardrails,Guardrail tests passed,16.0,count,PASS
