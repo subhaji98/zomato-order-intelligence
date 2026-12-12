@@ -1,0 +1,6 @@
+question,best_similarity,threshold,decision,expected_decision,test_pass
+What is the capital of France?,0.09048154950141907,0.48,ABSTAIN,ABSTAIN,1
+Can you help me book a flight to London?,0.2594708204269409,0.48,ABSTAIN,ABSTAIN,1
+Who won the last cricket World Cup?,0.06488338112831116,0.48,ABSTAIN,ABSTAIN,1
+How do I repair my laptop screen?,0.08450516313314438,0.48,ABSTAIN,ABSTAIN,1
+What is the weather forecast for tomorrow?,0.15015673637390137,0.48,ABSTAIN,ABSTAIN,1

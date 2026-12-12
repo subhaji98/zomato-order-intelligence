@@ -102,3 +102,38 @@
 
 
 
+
+## Part D4 - Grounded Answers and Similarity Guardrail Verification
+
+- Help-center documents: 18
+- Golden questions: 16
+- Embedding model: sentence-transformers/all-MiniLM-L6-v2
+- Similarity threshold: 0.48
+- Threshold calibration: PASS
+- Calibration accepted precision: 1.0000
+- Calibration coverage: 0.5625
+- Grounded answers generated: 9
+- Questions abstained: 7
+- Incorrect accepted sources: 0
+- Grounded answer accepted precision: 1.0000
+- Grounded answer coverage: 0.5625
+- Unsupported questions tested: 5
+- Unsupported questions correctly rejected: 5
+- Unsupported-question guardrail: PASS
+- Calibration CSV and report: PASS
+- Grounded answers CSV and report: PASS
+- Guardrail test CSV and report: PASS
+
+### D4 Limitations
+
+- Calibration uses a small synthetic golden set of 16 questions.
+- Negative guardrail evaluation uses five unrelated questions.
+- Answers are extractive and return the retrieved policy text rather than generated conversational responses.
+- Similarity threshold performance is not a production guarantee.
+
+### D4 Overall Verification
+
+- Policy-grounded answers: PASS
+- Similarity-based abstention: PASS
+- Unsupported-question rejection: PASS
+- Artifact verification: PASS
