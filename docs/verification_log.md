@@ -185,3 +185,28 @@
 - Final evaluation script: PASS
 - Scorecard generation: PASS
 - Final report generation: PASS
+
+## Part E1 - FastAPI Automated Tests
+
+- Test file: `tests/test_api.py`
+- Test framework: pytest 9.2.0
+- Python: 3.14.0
+- Total tests: 8
+- Passed: 8
+- Failed: 0
+- Result: PASS
+- Coverage: API endpoints, model metadata, ETA prediction, cancellation prediction, grounded support, prompt-injection rejection and invalid input validation.
+- Note: One AnyIO deprecation warning; no test failures.
+
+## Part E2 - Docker Deployment
+
+- [x] Docker image built successfully.
+- [x] Container started successfully.
+- [x] FastAPI startup completed.
+- [x] Health endpoint returned status ok.
+- [x] ETA prediction tested inside Docker.
+- [x] Cancellation-risk prediction tested inside Docker.
+- [x] Support assistant tested inside Docker.
+- [x] Grounded support answer and output guardrail verified.
+- [x] All 18 support documents loaded.
+

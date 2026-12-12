@@ -1,0 +1,15 @@
+﻿# API runtime
+fastapi==0.168.0
+uvicorn==0.51.0
+pydantic==2.14.4
+
+# Data processing and model inference
+numpy==2.5.1
+pandas==3.0.3
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+
+# Support assistant embeddings
+sentence-transformers==6.3.0
+torch==2.15.0

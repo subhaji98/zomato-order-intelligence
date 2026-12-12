@@ -1,0 +1,29 @@
+﻿# Core data processing
+numpy==2.5.1
+pandas==3.0.3
+scipy==1.18.1
+
+# Visualization
+matplotlib==3.11.2
+
+# Machine learning
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+joblib==1.6.0
+torch==2.15.0
+
+# Recommendation and retrieval
+chromadb==1.5.3
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+
+# API
+fastapi==0.168.0
+uvicorn==0.51.0
+pydantic==2.14.4
+
+# Testing
+httpx==0.29.0
+pytest==9.2.0
+anyio==4.14.1

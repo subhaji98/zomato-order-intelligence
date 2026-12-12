@@ -1,0 +1,33 @@
+﻿.git
+.github
+.venv
+venv
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+*.pyc
+*.pyo
+*.log
+.env
+.env.*
+.vscode
+.idea
+
+# Exclude training data and generated experiments
+data/*
+!data/help_center.json
+
+experiments/
+reports/
+logs/
+mlops/
+docs/
+tests/
+scripts/
+src/
+
+# Exclude large model artifacts not needed by the API
+models/*
+!models/eta_model.joblib
+!models/cancellation_model.joblib
