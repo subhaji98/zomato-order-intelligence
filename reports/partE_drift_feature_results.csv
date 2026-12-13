@@ -1,0 +1,15 @@
+feature,feature_type,psi,reference_missing_rate,current_missing_rate,missing_rate_delta,status
+city,categorical,0.002264,0.0,0.0,0.0,PASS
+items,numeric,0.000893,0.0,0.0,0.0,PASS
+order_value_inr,numeric,0.001771,0.0,0.0,0.0,PASS
+distance_km,numeric,0.00261,0.040552,0.038043,-0.002508,PASS
+prep_time_min,numeric,0.002428,0.029891,0.030936,0.001045,PASS
+rider_load,numeric,0.000993,0.029369,0.032609,0.00324,PASS
+weather,categorical,0.000682,0.020171,0.019231,-0.000941,PASS
+payment_mode,categorical,0.001161,0.0,0.0,0.0,PASS
+promo_used,categorical,0.000308,0.0,0.0,0.0,PASS
+order_hour,numeric,0.004693,0.0,0.0,0.0,PASS
+order_dayofweek,numeric,0.000635,0.0,0.0,0.0,PASS
+order_month,numeric,0.001734,0.0,0.0,0.0,PASS
+is_weekend,numeric,0.0,0.0,0.0,0.0,PASS
+is_peak_hour,numeric,0.0,0.0,0.0,0.0,PASS

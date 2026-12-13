@@ -258,3 +258,41 @@ Test file: tests/test_api.py
 - Metrics are not shared across multiple application workers.
 - External monitoring and persistent metrics storage are not configured.
 - Passing tests does not guarantee production security or reliability.
+
+## Part E5 - Data and Model Input Drift Detection
+
+**Status: PASS**
+
+Implemented: `scripts/partE_drift_detection.py`
+
+Reference dataset: `data/train.csv` (9,568 rows)  
+Current evaluation dataset: `data/test.csv` (2,392 rows)
+
+### Implementation
+- Monitored all 14 ETA model input features.
+- Applied the same feature engineering used by the ETA model.
+- Implemented Population Stability Index (PSI) for numerical and categorical features.
+- Monitored missing-value rate changes.
+- Added PASS, WARNING and ALERT status thresholds.
+
+### Results
+- Features monitored: 14
+- Features passed: 14
+- Features with warnings: 0
+- Features with alerts: 0
+- Overall status: PASS
+- Drift detected: No
+- Largest observed PSI: 0.004693
+
+### Automated Verification
+- Drift-specific tests: 5/5 passed.
+- Complete project test suite: 16/16 passed.
+- Failed tests: 0.
+
+### Generated Outputs
+- `reports/partE_drift_feature_results.csv`
+- `reports/partE_drift_summary.json`
+- `reports/partE_drift_detection_report.md`
+
+### Limitations
+The current dataset comparison uses a synthetic held-out test set rather than a live production data stream. PSI thresholds are project-defined heuristics. This monitoring detects input distribution changes; it does not independently detect concept drift or guarantee model accuracy.

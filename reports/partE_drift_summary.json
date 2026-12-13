@@ -1,0 +1,15 @@
+{
+    "reference_dataset": "data/train.csv",
+    "current_dataset": "data/test.csv",
+    "reference_rows": 9568,
+    "current_rows": 2392,
+    "features_monitored": 14,
+    "psi_warning_threshold": 0.1,
+    "psi_alert_threshold": 0.2,
+    "missing_rate_delta_threshold": 0.05,
+    "features_passed": 14,
+    "features_warning": 0,
+    "features_alert": 0,
+    "drift_detected": false,
+    "overall_status": "PASS"
+}
