@@ -2,7 +2,11 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from app.main import app
+import json
+import logging
+import uuid
+
+from app.main import app, JSONFormatter
 
 
 @pytest.fixture(scope="module")
@@ -115,3 +119,63 @@ def test_invalid_order_is_rejected(client):
     response = client.post("/predict/eta", json=invalid_order)
 
     assert response.status_code == 422
+
+def test_request_id_header(client):
+    response = client.get("/health")
+
+    assert response.status_code == 200
+    assert "X-Request-ID" in response.headers
+
+    request_id = response.headers["X-Request-ID"]
+    parsed_id = uuid.UUID(request_id)
+
+    assert str(parsed_id) == request_id
+
+
+def test_metrics_endpoint(client):
+    response = client.get("/metrics")
+
+    assert response.status_code == 200
+
+    result = response.json()
+
+    assert "total_requests" in result
+    assert "total_errors" in result
+    assert "status_codes" in result
+    assert "endpoints" in result
+    assert "average_response_time_ms" in result
+    assert "max_response_time_ms" in result
+
+    assert result["total_requests"] >= 1
+    assert result["total_errors"] >= 0
+
+
+def test_json_log_formatter():
+    formatter = JSONFormatter()
+
+    record = logging.LogRecord(
+        name="zomato_api",
+        level=logging.INFO,
+        pathname="test_api.py",
+        lineno=1,
+        msg="Test request completed",
+        args=(),
+        exc_info=None,
+    )
+
+    record.request_id = "test-request-123"
+    record.method = "GET"
+    record.path = "/health"
+    record.status_code = 200
+    record.duration_ms = 12.5
+
+    formatted = formatter.format(record)
+    result = json.loads(formatted)
+
+    assert result["level"] == "INFO"
+    assert result["message"] == "Test request completed"
+    assert result["request_id"] == "test-request-123"
+    assert result["method"] == "GET"
+    assert result["path"] == "/health"
+    assert result["status_code"] == 200
+    assert result["duration_ms"] == 12.5
