@@ -296,3 +296,45 @@ Current evaluation dataset: `data/test.csv` (2,392 rows)
 
 ### Limitations
 The current dataset comparison uses a synthetic held-out test set rather than a live production data stream. PSI thresholds are project-defined heuristics. This monitoring detects input distribution changes; it does not independently detect concept drift or guarantee model accuracy.
+## Part E6 — Responsible AI and Fairness Evaluation
+
+**Status:** PASS
+
+### Implementation
+- Created `scripts/partE_fairness.py`.
+- Evaluated the existing Logistic Regression cancellation model on the untouched test dataset.
+- Reused the original model threshold of 0.72 without retraining or threshold modification.
+- Compared cancellation-risk predictions across Bengaluru, Delhi, Hyderabad, Mumbai, and Pune.
+- Calculated actual cancellation rates, selection rates, precision, recall, false-positive rates, false-negative rates, accuracy, and group disparities.
+- Generated city-level CSV, JSON summary, and Markdown report.
+
+### Key Results
+- Test records evaluated: 2,392
+- Geographic groups evaluated: 5
+- Selection-rate difference: 0.0495
+- Recall difference: 0.2184
+- False-positive-rate difference: 0.0460
+- Selection-rate minimum/maximum ratio: 0.6176
+
+### Automated Verification
+- Fairness-specific tests: 5 passed
+- Complete project test suite: 21 passed, 0 failed
+- JSON summary validation: PASS
+
+### Responsible AI Limitations
+- City is a geographic comparison group, not a demographic protected attribute.
+- No demographic protected attributes are available.
+- Group disparities are descriptive and do not establish discrimination or causation.
+- No confidence intervals or statistical significance tests are included.
+- Synthetic test data cannot establish fairness in a real-world population.
+- No universal fairness pass/fail threshold is imposed.
+
+### Generated Artifacts
+- `scripts/partE_fairness.py`
+- `tests/test_fairness.py`
+- `reports/partE_fairness_by_city.csv`
+- `reports/partE_fairness_summary.json`
+- `reports/partE_fairness_report.md`
+
+### Verification Outcome
+Part E6 fairness evaluation and automated tests completed successfully.

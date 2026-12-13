@@ -1,0 +1,70 @@
+{
+  "evaluation": "City-level cancellation-risk fairness audit",
+  "model": "Logistic Regression",
+  "model_threshold": 0.7200000000000001,
+  "test_rows": 2392,
+  "cities_evaluated": 5,
+  "features_used": [
+    "city",
+    "items",
+    "order_value_inr",
+    "distance_km",
+    "prep_time_min",
+    "rider_load",
+    "weather",
+    "payment_mode",
+    "promo_used",
+    "order_hour",
+    "order_dayofweek",
+    "order_month",
+    "is_weekend",
+    "is_peak_hour"
+  ],
+  "disparities": {
+    "actual_cancellation_rate": {
+      "minimum": 0.05523809523809524,
+      "maximum": 0.08668076109936575,
+      "max_minus_min": 0.03144266586127051
+    },
+    "selection_rate": {
+      "minimum": 0.08,
+      "maximum": 0.1295238095238095,
+      "max_minus_min": 0.04952380952380951
+    },
+    "precision": {
+      "minimum": 0.21568627450980393,
+      "maximum": 0.39215686274509803,
+      "max_minus_min": 0.1764705882352941
+    },
+    "recall_tpr": {
+      "minimum": 0.3333333333333333,
+      "maximum": 0.5517241379310345,
+      "max_minus_min": 0.21839080459770116
+    },
+    "false_positive_rate": {
+      "minimum": 0.058823529411764705,
+      "maximum": 0.10483870967741936,
+      "max_minus_min": 0.046015180265654654
+    },
+    "false_negative_rate": {
+      "minimum": 0.4482758620689655,
+      "maximum": 0.6666666666666666,
+      "max_minus_min": 0.2183908045977011
+    },
+    "accuracy": {
+      "minimum": 0.8761904761904762,
+      "maximum": 0.9133333333333333,
+      "max_minus_min": 0.037142857142857144
+    },
+    "selection_rate_min_max_ratio": 0.6176470588235294
+  },
+  "overall_interpretation": "Descriptive group comparison. No universal fairness pass/fail threshold is imposed.",
+  "limitations": [
+    "City is a geographic grouping, not a demographic protected attribute.",
+    "The dataset contains no demographic attributes for demographic fairness evaluation.",
+    "Group metrics depend on sample size and cancellation prevalence.",
+    "No confidence intervals or statistical significance tests are calculated.",
+    "The synthetic test dataset does not establish real-world fairness.",
+    "The audit does not establish causal discrimination."
+  ]
+}
