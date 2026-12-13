@@ -210,3 +210,24 @@
 - [x] Grounded support answer and output guardrail verified.
 - [x] All 18 support documents loaded.
 
+
+## Part E3 - Automated Release Gates
+
+- [x] Required project artifacts verified.
+- [x] ETA model loading verified.
+- [x] ETA SHA-256 checksum verified.
+- [x] ETA MAE release threshold passed.
+- [x] ETA R-squared release threshold passed.
+- [x] Cancellation model loading verified.
+- [x] Cancellation PR-AUC threshold passed.
+- [x] Cancellation recall threshold passed.
+- [x] Dense retrieval Hit@5 threshold passed.
+- [x] Grounded-answer precision threshold passed.
+- [x] Unsupported-question guardrails passed (5/5).
+- [x] Input/output guardrails passed (16/16).
+- [x] API automated tests passed (8/8).
+- [x] Final release decision: PASS (13/13 checks).
+
+Report: reports/partE_release_gate_report.md
+Script: scripts/partE_release_gates.py
+
